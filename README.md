@@ -1,1 +1,2 @@
-# jonneV1
+This is just a Beta... 
+Hope it works
